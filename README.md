@@ -62,14 +62,23 @@ ClauseIQ solves this by analyzing any contract instantly for free.
 
 ## Project Structure
 ClauseIQ/
+
 ├── ingest.py          # PDF loading + clause-level chunking
+
 ├── pre_retrieval.py   # Query rewriting + expansion + decomposition
+
 ├── retrieval.py       # Hybrid search + Cohere reranking
+
 ├── post_retrieval.py  # Context compression + reranking
+
 ├── analyzer.py        # Clause extraction + risk scoring
+
 ├── chain.py           # Connects all components
+
 ├── app.py             # Streamlit UI
+
 ├── data/              # Contract PDFs go here
+
 └── pyproject.toml     # Dependencies
 
 ---
